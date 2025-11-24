@@ -1,8 +1,7 @@
-
 import { Suspense } from 'react'
 import './App.css'
 import "./index.css"
-import Bottles from '../public/bottles/bottles'
+import Bottles from './components/Bottles'
 
 
 const bottlesPromise = fetch('../public/bottles.json').then(res => res.json());
